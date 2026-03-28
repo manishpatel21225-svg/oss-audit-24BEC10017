@@ -1,0 +1,39 @@
+============================================================
+              MY OPEN SOURCE MANIFESTO
+         Inspired by the Linux Kernel Community
+============================================================
+
+Date: March 28, 2026
+Author: manish
+System: LAPTOP-S011IATM
+Kernel: 6.6.87.2-microsoft-standard-WSL2
+
+--- MY OPEN SOURCE PHILOSOPHY ---
+
+Open source means software whose source code is freely available for anyone to view, modify, and share. It's about transparency and collaboration.
+
+--- MY DEPENDENCE ON OPEN SOURCE ---
+
+Every day, I rely on 'Linux kernel' and countless other open-source
+tools.
+
+--- MY PLEDGE TO THE COMMUNITY ---
+
+The open-source community is 'Collaborative'.
+
+I commit to building and sharing 'A simple web framework' freely with the world.
+
+--- MY COMMITMENT ---
+
+I pledge to:
+• Use open-source software where possible
+• Share my code and knowledge
+• Help newcomers to open source
+• Contribute back to projects I use
+
+I stand on the shoulders of giants - Torvalds, Stallman, and
+thousands of unnamed contributors.
+
+============================================================
+Generated on: March 28, 2026
+============================================================

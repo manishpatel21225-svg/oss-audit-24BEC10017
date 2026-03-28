@@ -1,0 +1,22 @@
+[0;34m============================================================[0m
+[0;32m         KERNEL PACKAGE INSPECTOR                           [0m
+[0;34m============================================================[0m
+
+[1;33m--- CURRENT KERNEL ---[0m
+Running Kernel: [0;32m6.6.87.2-microsoft-standard-WSL2[0m
+
+[1;33m--- KERNEL HEADERS ---[0m
+[0;31m✗ Kernel headers are NOT installed[0m
+
+[1;33m--- LOADED KERNEL MODULES ---[0m
+Total modules loaded: [0;32m17[0m
+
+[0;34m============================================================[0m
+[0;32m           PHILOSOPHICAL NOTE: THE LINUX KERNEL             [0m
+[0;34m============================================================[0m
+
+Started in 1991 by Linus Torvalds
+Today powers 100% of world's top 500 supercomputers
+Philosophy: 'Release early, release often'
+
+[0;34m============================================================[0m

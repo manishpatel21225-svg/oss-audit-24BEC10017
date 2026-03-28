@@ -1,0 +1,66 @@
+
+============================================================
+              MY OPEN SOURCE MANIFESTO
+         Inspired by the Linux Kernel Philosophy
+============================================================
+
+Date: March 28, 2026
+Author: manish
+System: LAPTOP-S011IATM
+Kernel: 6.6.87.2-microsoft-standard-WSL2
+
+--- THE KERNEL OF MY BELIEFS ---
+
+I, manish, believe that software, like knowledge, should be free.
+
+Every day, I rely on 'protect. It's not just about price—it's about liberty:' and countless other open-source tools.
+These tools exist because someone, somewhere, had a problem and
+chose to solve it in the open, sharing their solution freely.
+
+--- MY DEFINITION OF FREEDOM ---
+
+"This is the freedom that the Linux Kernel and the GPL license"
+
+This is the freedom that the Linux Kernel and the GPL license
+protect. It's not just about price—it's about liberty:
+the freedom to study, modify, share, and control the software
+that runs my digital life.
+
+--- MY COMMITMENT TO THE COMMUNITY ---
+
+The open-source community is 'that runs my digital life.'. I've seen
+how collaboration across continents produces something greater
+than any individual or corporation could create alone.
+
+Inspired by this, I commit to building and sharing 'the freedom to study, modify, share, and control the software'
+freely with the world. I will add my code, my knowledge, and
+my time to the collective pool of human knowledge.
+
+--- THE LESSONS FROM LINUS ---
+
+From Linus Torvalds and the Linux Kernel community, I learn:
+
+1. "Release early, release often." — Don't wait for perfection.
+2. "Given enough eyeballs, all bugs are shallow." — Trust the community.
+3. "Talk is cheap. Show me the code." — Let my work speak for itself.
+4. "Be nice, don't be a jerk." — Community matters.
+
+--- MY PLEDGE ---
+
+I pledge to:
+• Use open-source software where practical
+• Share my code and documentation
+• Report bugs in tools I depend on
+• Help newcomers to open source
+• Contribute back to projects that sustain me
+
+By doing this, I add my brick to the cathedral of open knowledge.
+I stand on the shoulders of giants—Torvalds, Stallman, and thousands
+of unnamed contributors—and I offer my shoulders for those who follow.
+
+"The Linux Kernel: Because sharing is caring, and freedom is priceless."
+
+============================================================
+Generated on: March 28, 2026
+============================================================
+
